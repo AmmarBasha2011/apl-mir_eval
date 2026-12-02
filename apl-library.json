@@ -1,0 +1,18 @@
+{
+  "name": "mir_eval",
+  "version": "1.0.0",
+  "title": "مكتبة mir_eval للغة APL",
+  "description": "تقييم استرجاع الموسيقى. كلمات عربية للغة APL تلف حزمة mir_eval.",
+  "entry": "mir_eval_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mir_eval"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mir_eval"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mir_eval"
+}
